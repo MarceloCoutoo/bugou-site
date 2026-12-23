@@ -1,0 +1,21 @@
+@font-face { font-family: "Baloo 2"; src: url("baloo-2-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+:root { color-scheme: dark; --preto: #05070d; --linha: #26324d; --texto: #f4f7ff; --suave: #a5b1cc; --azul: #19b5ff; --amarelo: #ffd91a; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 760px; min-height: 100vh; padding: 24px 24px 56px; background: var(--preto); color: var(--texto); font: 17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+a { color: var(--azul); }
+:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
+h1, h2 { font-family: "Baloo 2", "Segoe UI", sans-serif; font-weight: 800; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(32px, 7vw, 44px); margin: 32px 0 8px; }
+h2 { font-size: 23px; margin: 36px 0 8px; }
+p, ul { margin: 0 0 14px; }
+li { margin-bottom: 6px; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; }
+nav { display: flex; gap: 20px; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 800 28px/1 "Baloo 2", sans-serif; color: var(--amarelo); text-shadow: 2px 2px 0 #0076b3; }
+.marca img { width: 44px; height: 44px; }
+.abertura { text-align: center; padding: 48px 0 24px; }
+.abertura img { width: 168px; height: 168px; }
+.abertura h1 { font-size: clamp(56px, 16vw, 92px); margin: 8px 0 0; color: var(--amarelo); text-shadow: 4px 4px 0 #0076b3; }
+.abertura p { font-size: 21px; }
+.data, footer { color: var(--suave); font-size: 15px; }
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--linha); }
